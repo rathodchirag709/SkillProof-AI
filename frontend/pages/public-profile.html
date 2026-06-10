@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Public Profile | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/public-profile-page.css" />
+  </head>
+  <body>
+    <main class="profile-page">
+      <header class="profile-topbar">
+        <a class="profile-brand" href="../index.html">SkillProof AI</a>
+        <nav class="profile-nav" aria-label="Public profile navigation">
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#certificates">Certificates</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <section class="profile-hero">
+        <div class="profile-intro">
+          <span class="verified-profile-badge" data-profile-badge>Verified Developer</span>
+          <h1 data-profile-name>Chirag Sharma</h1>
+          <p data-profile-bio>
+            Frontend learner focused on JavaScript, responsive UI, and building
+            proof-driven projects for recruiter review.
+          </p>
+
+          <div class="profile-actions">
+            <a class="primary-button" href="#projects">View Projects</a>
+            <button class="secondary-button" type="button" data-share-profile>
+              Share Profile
+            </button>
+          </div>
+          <p class="share-status" data-share-status></p>
+        </div>
+
+        <aside class="profile-score-card">
+          <span>SkillProof Score</span>
+          <strong data-profile-score>87</strong>
+          <p data-profile-score-summary>Strong project proof with active profile improvement.</p>
+        </aside>
+      </section>
+
+      <section class="profile-section" id="skills">
+        <div class="profile-section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Verified technical proof</h2>
+        </div>
+        <div class="profile-skill-grid" data-profile-skills>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Responsive UI</span>
+          <span>GitHub</span>
+          <span>React Basics</span>
+        </div>
+      </section>
+
+      <section class="profile-section" id="projects">
+        <div class="profile-section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Project showcase</h2>
+        </div>
+
+        <div class="profile-card-grid" data-profile-projects>
+          <article class="profile-card">
+            <h3>Portfolio Website</h3>
+            <p>Responsive portfolio with clean sections and project proof.</p>
+            <span>HTML, CSS, JavaScript</span>
+          </article>
+
+          <article class="profile-card">
+            <h3>Weather App</h3>
+            <p>API-based weather UI with city search and clean result cards.</p>
+            <span>JavaScript, API</span>
+          </article>
+
+          <article class="profile-card">
+            <h3>Quiz App</h3>
+            <p>Interactive quiz flow with scoring and simple validation.</p>
+            <span>DOM, Forms</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="profile-section" id="certificates">
+        <div class="profile-section-heading">
+          <p class="eyebrow">Certificates</p>
+          <h2>Learning proof</h2>
+        </div>
+
+        <div class="profile-card-grid" data-profile-certificates>
+          <article class="profile-card">
+            <h3>JavaScript Basics</h3>
+            <p>Issued by Skill Academy</p>
+            <span>Verified</span>
+          </article>
+
+          <article class="profile-card">
+            <h3>Responsive Web Design</h3>
+            <p>Issued by FreeCodeCamp</p>
+            <span>Verified</span>
+          </article>
+
+          <article class="profile-card">
+            <h3>React Fundamentals</h3>
+            <p>Issued by Online Course</p>
+            <span>Pending</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="profile-contact" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 data-profile-contact-heading>Ready for frontend opportunities</h2>
+          <p data-profile-contact-copy>Recruiters can review public proof and contact the student.</p>
+        </div>
+
+        <div class="profile-links" data-profile-links>
+          <a href="mailto:chirag@example.com">Email</a>
+          <a href="https://github.com/chirag">GitHub</a>
+          <a href="https://linkedin.com/in/chirag">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/public-profile-page.js"></script>
+  </body>
+</html>

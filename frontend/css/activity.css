@@ -1,0 +1,48 @@
+.activity-resume-panel {
+  margin-top: 18px;
+}
+
+.activity-resume-list {
+  display: grid;
+  gap: 14px;
+}
+
+.activity-resume-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  background: rgba(8, 17, 31, 0.68);
+}
+
+.activity-resume-card strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #f4f7fb;
+  font-size: 1.08rem;
+}
+
+.activity-resume-card p {
+  margin-bottom: 0;
+  color: #b8c4d8;
+}
+
+.activity-resume-card button {
+  min-height: 38px;
+  flex: 0 0 auto;
+  padding: 0 12px;
+  border-radius: 8px;
+  color: #ffb8c1;
+  background: rgba(255, 93, 119, 0.12);
+  border: 1px solid rgba(255, 93, 119, 0.24);
+  font-weight: 800;
+}
+
+@media (max-width: 900px) {
+  .activity-resume-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saved Candidates | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/recruiter-dashboard.css" />
+  </head>
+  <body data-required-role="recruiter">
+    <main class="recruiter-dashboard-page">
+      <header class="recruiter-topbar">
+        <a class="recruiter-brand" href="../index.html">SkillProof AI</a>
+        <nav class="recruiter-nav" aria-label="Recruiter dashboard">
+          <a href="recruiter-dashboard.html">Search</a>
+          <a class="is-active" href="recruiter-saved.html">Saved</a>
+          <a href="recruiter-compare.html">Compare</a>
+        </nav>
+        <div class="recruiter-account">
+          <span data-recruiter-user>Loading...</span>
+          <button type="button" data-logout-button>Logout</button>
+        </div>
+      </header>
+
+      <section class="recruiter-content">
+        <header class="recruiter-hero">
+          <div>
+            <p class="eyebrow">Saved candidates</p>
+            <h1>Your bookmarked students.</h1>
+            <p>Review saved candidates and remove them from your shortlist.</p>
+          </div>
+        </header>
+
+        <section class="recruiter-mini-panel">
+          <h2>Saved Candidates</h2>
+          <ul class="recruiter-mini-list" data-list-container data-list-type="saved">
+            <li>
+              <span>Chirag Sharma</span>
+              <button type="button" data-remove-item>Remove</button>
+            </li>
+            <li>
+              <span>Aarav Mehta</span>
+              <button type="button" data-remove-item>Remove</button>
+            </li>
+          </ul>
+        </section>
+
+        <p class="recruiter-status" data-list-status></p>
+      </section>
+    </main>
+
+    <script src="../js/recruiter-auth.js"></script>
+    <script src="../js/recruiter-list.js"></script>
+  </body>
+</html>

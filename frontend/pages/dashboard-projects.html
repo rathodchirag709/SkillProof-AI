@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/student-dashboard.css" />
+    <link rel="stylesheet" href="../css/dashboard-projects.css" />
+  </head>
+  <body data-required-role="student">
+    <main class="student-dashboard-page">
+      <header class="student-topbar">
+        <a class="dashboard-brand" href="../index.html">SkillProof AI</a>
+        <nav class="dashboard-nav" aria-label="Student dashboard">
+          <a href="student-dashboard.html">Overview</a>
+          <a href="dashboard-skills.html">Skills</a>
+          <a href="dashboard-projects.html" class="is-active">Projects</a>
+          <a href="certificates.html">Certificates</a>
+          <a href="ai-suggestions.html">AI Suggestions</a>
+          <a href="public-profile.html">Public Profile</a>
+          <a href="dashboard-activity.html">Activity</a>
+          <a href="edit-profile.html">Edit Profile</a>
+        </nav>
+        <div class="dashboard-account">
+          <span data-dashboard-user>Loading...</span>
+          <button type="button" data-logout-button>Logout</button>
+        </div>
+      </header>
+
+      <section class="dashboard-content">
+        <header class="dashboard-header">
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h1>Your project proof</h1>
+            <p>Show project quality, GitHub links, live demos, and tech stack.</p>
+          </div>
+          <a class="primary-button" href="add-project.html">Add Project</a>
+        </header>
+
+        <div class="dashboard-stats">
+          <article>
+            <span>Total Projects</span>
+            <strong data-project-total>--</strong>
+          </article>
+          <article>
+            <span>Verified</span>
+            <strong data-project-verified>--</strong>
+          </article>
+          <article>
+            <span>Live Demos</span>
+            <strong data-project-live>--</strong>
+          </article>
+          <article>
+            <span>Project Score</span>
+            <strong data-project-score>--</strong>
+          </article>
+        </div>
+
+        <section class="dashboard-grid project-page-grid">
+          <article class="dashboard-panel">
+            <div class="panel-heading">
+              <h2>Recent Projects</h2>
+              <a class="panel-button" href="add-project.html">Add Project</a>
+            </div>
+            <ul class="dashboard-list project-card-list" data-project-list>
+              <li>Portfolio website - verified</li>
+              <li>Weather app - GitHub linked</li>
+              <li>Quiz app - review pending</li>
+            </ul>
+          </article>
+
+          <article class="dashboard-panel">
+            <div class="panel-heading">
+              <h2>Project Improvements</h2>
+            </div>
+            <ul class="dashboard-list" data-project-improvements>
+              <li>Add README screenshots to Weather app</li>
+              <li>Add live demo link for Quiz app</li>
+              <li>Explain tech stack in project descriptions</li>
+            </ul>
+          </article>
+        </section>
+
+        <p class="dashboard-message" data-projects-message></p>
+
+        <footer class="dashboard-footer">
+          <span>SkillProof AI</span>
+          <span>Projects Page</span>
+        </footer>
+      </section>
+    </main>
+    <script src="../js/api.js"></script>
+    <script src="../js/dashboard-auth.js"></script>
+    <script src="../js/dashboard-projects.js"></script>
+  </body>
+</html>

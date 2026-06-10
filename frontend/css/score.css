@@ -1,0 +1,104 @@
+.score-section {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 80px 0;
+}
+
+.score-panel {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 24px;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.score-copy {
+  max-width: 720px;
+}
+
+.score-copy h2 {
+  margin-bottom: 14px;
+  font-size: clamp(1.9rem, 5vw, 3.2rem);
+  line-height: 1.12;
+}
+
+.score-copy p:last-child {
+  margin-bottom: 0;
+  color: #b8c4d8;
+  line-height: 1.65;
+}
+
+.score-meter {
+  width: 180px;
+  height: 180px;
+  display: grid;
+  place-items: center;
+  border: 12px solid rgba(100, 240, 199, 0.2);
+  border-top-color: #64f0c7;
+  border-right-color: #64f0c7;
+  border-radius: 50%;
+  background: rgba(8, 17, 31, 0.7);
+}
+
+.score-value {
+  font-size: 3.4rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.score-total {
+  margin-top: -36px;
+  color: #b8c4d8;
+  font-weight: 700;
+}
+
+.score-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.score-item {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: rgba(12, 27, 48, 0.76);
+}
+
+.score-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.score-row h3 {
+  margin-bottom: 0;
+  font-size: 1.05rem;
+}
+
+.score-row span {
+  color: #64f0c7;
+  font-weight: 800;
+}
+
+.score-bar {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.score-bar span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: #64f0c7;
+  transition: width 900ms ease;
+}

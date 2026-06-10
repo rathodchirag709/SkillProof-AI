@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Profile | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/edit-profile.css" />
+  </head>
+  <body data-required-role="student">
+    <main class="edit-profile-page">
+      <section class="edit-profile-panel">
+        <div class="edit-profile-header">
+          <div>
+            <a class="edit-back-link" href="student-dashboard.html">Dashboard</a>
+            <p class="eyebrow">Edit profile</p>
+            <h1>Update your student profile</h1>
+            <p>Keep your public proof and professional links up to date.</p>
+          </div>
+        </div>
+
+        <form class="edit-profile-form" action="student-dashboard.html" data-edit-profile-form>
+          <label>
+            Full name
+            <input type="text" name="name" placeholder="Your full name" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+
+          <label>
+            Short bio
+            <textarea
+              name="bio"
+              rows="4"
+              placeholder="Frontend learner focused on JavaScript projects and clean UI."
+              required
+            ></textarea>
+          </label>
+
+          <div class="edit-form-grid">
+            <label>
+              GitHub
+              <input type="url" name="github" placeholder="https://github.com/username" />
+            </label>
+
+            <label>
+              LinkedIn
+              <input type="url" name="linkedin" placeholder="https://linkedin.com/in/username" />
+            </label>
+          </div>
+
+          <div class="edit-form-grid">
+            <label>
+              LeetCode
+              <input type="url" name="leetcode" placeholder="https://leetcode.com/username" />
+            </label>
+
+            <label>
+              Location
+              <input type="text" name="location" placeholder="India" />
+            </label>
+          </div>
+
+          <button class="primary-button" type="submit">Save Profile</button>
+          <p class="edit-profile-status" data-edit-profile-status></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/edit-profile.js"></script>
+    <script src="../js/dashboard-auth.js"></script>
+  </body>
+</html>

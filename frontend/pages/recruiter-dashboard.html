@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recruiter Dashboard | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/recruiter-dashboard.css" />
+  </head>
+  <body data-required-role="recruiter">
+    <main class="recruiter-dashboard-page">
+      <header class="recruiter-topbar">
+        <a class="recruiter-brand" href="../index.html">SkillProof AI</a>
+        <nav class="recruiter-nav" aria-label="Recruiter dashboard">
+          <a class="is-active" href="recruiter-dashboard.html">Search</a>
+          <a href="recruiter-saved.html">Saved</a>
+          <a href="recruiter-compare.html">Compare</a>
+        </nav>
+        <div class="recruiter-account">
+          <span data-recruiter-user>Loading...</span>
+          <button type="button" data-logout-button>Logout</button>
+        </div>
+      </header>
+
+      <section class="recruiter-content">
+        <header class="recruiter-hero">
+          <div>
+            <p class="eyebrow">Recruiter dashboard</p>
+            <h1>Find candidates by verified proof.</h1>
+            <p>Search students by skills, score, projects, and verification status.</p>
+          </div>
+        </header>
+
+        <section class="recruiter-search-card">
+          <label for="recruiter-search">Search students</label>
+          <div class="recruiter-search-row">
+            <input
+              id="recruiter-search"
+              type="text"
+              placeholder="Search React, JavaScript, DSA..."
+              data-recruiter-search
+            />
+            <button type="button" data-recruiter-search-button>Search</button>
+          </div>
+
+          <div class="recruiter-filters">
+            <button type="button" data-recruiter-filter>MERN</button>
+            <button type="button" data-recruiter-filter>JavaScript</button>
+            <button type="button" data-recruiter-filter>Verified</button>
+            <button type="button" data-recruiter-filter>Score 80+</button>
+          </div>
+        </section>
+
+        <section class="candidate-results" data-candidate-results>
+          <article class="recruiter-candidate-card">
+            <div>
+              <span class="candidate-badge">Verified</span>
+              <h2>Chirag Sharma</h2>
+              <p>Frontend learner with verified projects and improving resume proof.</p>
+              <div class="candidate-skills">
+                <span>JavaScript</span>
+                <span>CSS</span>
+                <span>Projects</span>
+              </div>
+            </div>
+            <div class="candidate-actions">
+              <strong>87</strong>
+              <a href="public-profile.html">View Profile</a>
+              <button type="button" data-bookmark-candidate data-candidate-name="Chirag Sharma">
+                Bookmark
+              </button>
+              <button type="button" data-compare-candidate data-candidate-name="Chirag Sharma">
+                Compare
+              </button>
+            </div>
+          </article>
+
+          <article class="recruiter-candidate-card">
+            <div>
+              <span class="candidate-badge">Verified</span>
+              <h2>Aarav Mehta</h2>
+              <p>JavaScript developer with UI projects and clean GitHub proof.</p>
+              <div class="candidate-skills">
+                <span>HTML</span>
+                <span>JavaScript</span>
+                <span>GitHub</span>
+              </div>
+            </div>
+            <div class="candidate-actions">
+              <strong>82</strong>
+              <a href="public-profile.html">View Profile</a>
+              <button type="button" data-bookmark-candidate data-candidate-name="Aarav Mehta">
+                Bookmark
+              </button>
+              <button type="button" data-compare-candidate data-candidate-name="Aarav Mehta">
+                Compare
+              </button>
+            </div>
+          </article>
+
+          <article class="recruiter-candidate-card">
+            <div>
+              <span class="candidate-badge pending">Pending</span>
+              <h2>Priya Singh</h2>
+              <p>Portfolio projects, certificates, and active learning roadmap.</p>
+              <div class="candidate-skills">
+                <span>Portfolio</span>
+                <span>CSS</span>
+                <span>Certificates</span>
+              </div>
+            </div>
+            <div class="candidate-actions">
+              <strong>79</strong>
+              <a href="public-profile.html">View Profile</a>
+              <button type="button" data-bookmark-candidate data-candidate-name="Priya Singh">
+                Bookmark
+              </button>
+              <button type="button" data-compare-candidate data-candidate-name="Priya Singh">
+                Compare
+              </button>
+            </div>
+          </article>
+        </section>
+
+        <p class="recruiter-status" data-recruiter-status></p>
+
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/recruiter-auth.js"></script>
+    <script src="../js/recruiter-dashboard.js"></script>
+  </body>
+</html>

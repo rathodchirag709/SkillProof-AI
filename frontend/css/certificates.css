@@ -1,0 +1,144 @@
+.certificate-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.certificate-list {
+  display: grid;
+  gap: 14px;
+}
+
+.certificate-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  background: rgba(8, 17, 31, 0.68);
+}
+
+.certificate-card h3 {
+  margin-bottom: 6px;
+  font-size: 1.08rem;
+}
+
+.certificate-card p {
+  margin-bottom: 0;
+  color: #b8c4d8;
+}
+
+.certificate-actions a,
+.certificate-actions span:not(.certificate-badge),
+.certificate-card button {
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  border-radius: 8px;
+  font-weight: 800;
+}
+
+.certificate-actions a {
+  color: #07111f;
+  background: #64f0c7;
+}
+
+.certificate-actions span:not(.certificate-badge) {
+  color: #b8c4d8;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.certificate-card button {
+  color: #f4f7fb;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.certificate-card button:hover {
+  color: #ffb8c1;
+  background: rgba(255, 93, 119, 0.12);
+}
+
+.certificate-badge {
+  flex: 0 0 auto;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.certificate-badge.verified {
+  color: #07111f;
+  background: #64f0c7;
+}
+
+.certificate-badge.pending {
+  color: #dbe7f7;
+  background: rgba(115, 137, 255, 0.24);
+}
+
+.certificate-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.certificate-form {
+  display: grid;
+  gap: 16px;
+}
+
+.certificate-form label {
+  display: grid;
+  gap: 8px;
+  color: #dbe7f7;
+  font-weight: 700;
+}
+
+.certificate-form input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  color: #f4f7fb;
+  background: rgba(8, 17, 31, 0.76);
+  font: inherit;
+}
+
+.certificate-form .primary-button {
+  width: fit-content;
+  margin-top: 4px;
+}
+
+.certificate-status {
+  min-height: 24px;
+  margin: 0;
+  color: #64f0c7;
+  font-weight: 800;
+}
+
+.certificate-status.is-error {
+  color: #ff8a8a;
+}
+
+@media (max-width: 900px) {
+  .certificate-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .certificate-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .certificate-actions {
+    justify-content: flex-start;
+    width: 100%;
+  }
+}

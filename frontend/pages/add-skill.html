@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Skill | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/skill-form.css" />
+  </head>
+  <body data-required-role="student">
+    <main class="skill-form-page">
+      <section class="skill-form-panel">
+        <a class="skill-back-link" href="dashboard-skills.html">Skills</a>
+        <div class="skill-form-heading">
+          <p class="eyebrow">Add skill</p>
+          <h1>Add proof for a skill</h1>
+          <p>Keep skills connected with project links and verification status.</p>
+        </div>
+
+        <form class="skill-form" action="dashboard-skills.html" data-skill-form>
+          <label>
+            Skill name
+            <input type="text" name="skill" placeholder="JavaScript" required />
+          </label>
+
+          <label>
+            Proof link
+            <input type="url" name="proofLink" placeholder="https://github.com/user/project" />
+          </label>
+
+          <label>
+            Skill level
+            <select name="level" required>
+              <option value="">Select level</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </label>
+
+          <button class="primary-button" type="submit">Save Skill</button>
+          <p class="skill-form-status" data-skill-form-status></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/skill-form.js"></script>
+    <script src="../js/dashboard-auth.js"></script>
+  </body>
+</html>

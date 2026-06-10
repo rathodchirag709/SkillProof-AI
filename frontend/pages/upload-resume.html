@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Upload Resume | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/resume-upload.css" />
+  </head>
+  <body data-required-role="student">
+    <main class="resume-upload-page">
+      <section class="resume-upload-panel">
+        <a class="resume-back-link" href="dashboard-activity.html">Activity</a>
+        <div class="resume-upload-heading">
+          <p class="eyebrow">Upload resume</p>
+          <h1>Add your resume for analysis</h1>
+          <p>Save resume file details and target role for backend AI analysis.</p>
+        </div>
+
+        <form class="resume-upload-form" action="dashboard-activity.html" data-resume-form>
+          <label>
+            Resume file
+            <input type="file" name="resume" accept=".pdf,.doc,.docx" required />
+          </label>
+
+          <label>
+            Target role
+            <input type="text" name="targetRole" placeholder="Frontend Developer" required />
+          </label>
+
+          <button class="primary-button" type="submit">Upload Resume</button>
+          <p class="resume-upload-status" data-resume-status></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/resume-upload.js"></script>
+    <script src="../js/dashboard-auth.js"></script>
+  </body>
+</html>

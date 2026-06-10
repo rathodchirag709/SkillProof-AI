@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Project | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/project-form.css" />
+  </head>
+  <body data-required-role="student">
+    <main class="project-form-page">
+      <section class="project-form-panel">
+        <a class="project-back-link" href="dashboard-projects.html">Projects</a>
+        <div class="project-form-heading">
+          <p class="eyebrow">Add project</p>
+          <h1>Add your project proof</h1>
+          <p>Save project details that recruiters can verify later.</p>
+        </div>
+
+        <form class="project-form" action="dashboard-projects.html" data-project-form>
+          <label>
+            Project title
+            <input type="text" name="title" placeholder="Portfolio Website" required />
+          </label>
+
+          <label>
+            Description
+            <textarea
+              name="description"
+              rows="4"
+              placeholder="Explain what you built and what problem it solves."
+              required
+            ></textarea>
+          </label>
+
+          <div class="project-form-grid">
+            <label>
+              GitHub link
+              <input type="url" name="github" placeholder="https://github.com/user/project" required />
+            </label>
+
+            <label>
+              Live link
+              <input type="url" name="live" placeholder="https://project-demo.com" />
+            </label>
+          </div>
+
+          <label>
+            Tech stack
+            <input type="text" name="techStack" placeholder="HTML, CSS, JavaScript" required />
+          </label>
+
+          <button class="primary-button" type="submit">Save Project</button>
+          <p class="project-form-status" data-project-form-status></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/project-form.js"></script>
+    <script src="../js/dashboard-auth.js"></script>
+  </body>
+</html>

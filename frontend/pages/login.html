@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/auth.css" />
+  </head>
+  <body>
+    <main class="auth-page">
+      <section class="auth-panel">
+        <a class="auth-brand" href="../index.html">SkillProof AI</a>
+        <div class="auth-heading">
+          <p class="eyebrow">Welcome back</p>
+          <h1>Login to your account</h1>
+          <p>Continue to your SkillProof dashboard.</p>
+        </div>
+
+        <form
+          class="auth-form"
+          action="student-dashboard.html"
+          data-auth-form
+          data-auth-mode="login"
+          data-success-message="Login successful. Opening your dashboard..."
+          data-redirect-to="student-dashboard.html"
+        >
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+
+          <label>
+            Password
+            <input type="password" name="password" placeholder="Enter password" required />
+          </label>
+
+          <button class="primary-button" type="submit">Login</button>
+          <p class="form-status" data-form-status></p>
+        </form>
+
+        <p class="auth-switch">
+          New to SkillProof?
+          <a href="register.html">Create an account</a>
+        </p>
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/auth-form.js"></script>
+  </body>
+</html>

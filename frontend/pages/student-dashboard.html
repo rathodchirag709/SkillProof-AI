@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Dashboard | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/student-dashboard.css" />
+  </head>
+  <body data-required-role="student">
+    <main class="student-dashboard-page">
+      <header class="student-topbar">
+        <a class="dashboard-brand" href="../index.html">SkillProof AI</a>
+        <nav class="dashboard-nav" aria-label="Student dashboard">
+          <a href="student-dashboard.html" class="is-active">Overview</a>
+          <a href="dashboard-skills.html">Skills</a>
+          <a href="dashboard-projects.html">Projects</a>
+          <a href="certificates.html">Certificates</a>
+          <a href="ai-suggestions.html">AI Suggestions</a>
+          <a href="public-profile.html">Public Profile</a>
+          <a href="dashboard-activity.html">Activity</a>
+          <a href="edit-profile.html">Edit Profile</a>
+        </nav>
+        <div class="dashboard-account">
+          <span data-dashboard-user>Loading...</span>
+          <button type="button" data-logout-button>Logout</button>
+        </div>
+      </header>
+
+      <section class="dashboard-content">
+        <header class="dashboard-header" id="overview">
+          <div>
+            <p class="eyebrow">Student dashboard</p>
+            <h1>Welcome back, <span data-dashboard-user>Student</span></h1>
+            <p>Track your profile, proof, and improvement progress.</p>
+          </div>
+          <a class="primary-button" href="add-skill.html">Add Skill</a>
+        </header>
+
+        <div class="dashboard-stats">
+          <article>
+            <span>SkillProof Score</span>
+            <strong data-score-stat>--</strong>
+          </article>
+          <article>
+            <span>Profile Complete</span>
+            <strong data-completion-stat>--</strong>
+          </article>
+          <article>
+            <span>Projects</span>
+            <strong data-project-count>--</strong>
+          </article>
+          <article>
+            <span>Certificates</span>
+            <strong data-certificate-count>--</strong>
+          </article>
+        </div>
+
+        <section class="dashboard-panel" id="skills">
+          <div class="panel-heading">
+            <h2>Top Skills</h2>
+            <a class="panel-button" href="add-skill.html">Add New</a>
+          </div>
+          <div class="dashboard-tags" data-dashboard-skills>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React Basics</span>
+            <span>GitHub</span>
+          </div>
+        </section>
+
+        <section class="dashboard-grid dashboard-insights">
+          <article class="dashboard-panel progress-panel">
+            <div class="panel-heading">
+              <h2>Profile Completion</h2>
+              <span class="panel-status" data-completion-panel>--</span>
+            </div>
+            <div
+              class="completion-track"
+              data-completion-track
+              aria-label="Profile completion loading"
+            >
+              <span data-completion-bar></span>
+            </div>
+            <ul class="dashboard-list compact-list" data-completion-list>
+              <li>Profile photo and basic details added</li>
+              <li>Projects and skills need more proof links</li>
+              <li>LinkedIn verification is still pending</li>
+            </ul>
+          </article>
+
+          <article class="dashboard-panel resume-panel">
+            <div class="panel-heading">
+              <h2>Resume Analysis</h2>
+              <a class="panel-button" href="ai-suggestions.html">Analyze</a>
+            </div>
+            <div class="resume-score">
+              <strong data-resume-score>--</strong>
+              <span>ATS Score</span>
+            </div>
+            <p data-resume-summary>
+              Resume is strong, but adding TypeScript, Docker, and project
+              metrics can improve recruiter match.
+            </p>
+          </article>
+        </section>
+
+        <section class="dashboard-grid dashboard-detail-grid">
+          <article class="dashboard-panel" id="projects">
+            <div class="panel-heading">
+              <h2>Recent Projects</h2>
+              <a class="panel-button" href="add-project.html">Add Project</a>
+            </div>
+            <ul class="dashboard-list" data-recent-projects>
+              <li>Portfolio website - verified</li>
+              <li>Weather app - GitHub linked</li>
+              <li>Quiz app - review pending</li>
+            </ul>
+          </article>
+
+          <article class="dashboard-panel" id="activity">
+            <div class="panel-heading">
+              <h2>Activity</h2>
+              <a class="panel-button" href="upload-resume.html">Upload Resume</a>
+            </div>
+            <ul class="dashboard-list" data-dashboard-activity>
+              <li>Resume uploaded for AI analysis</li>
+              <li>GitHub profile connected</li>
+              <li>Certificate verification pending</li>
+            </ul>
+          </article>
+        </section>
+
+        <p class="dashboard-message" data-dashboard-message></p>
+
+        <footer class="dashboard-footer">
+          <span>SkillProof AI</span>
+          <span>Demo Dashboard</span>
+        </footer>
+      </section>
+    </main>
+    <script src="../js/api.js"></script>
+    <script src="../js/dashboard-auth.js"></script>
+    <script src="../js/student-dashboard.js"></script>
+  </body>
+</html>

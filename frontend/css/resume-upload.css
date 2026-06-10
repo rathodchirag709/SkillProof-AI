@@ -1,0 +1,73 @@
+.resume-upload-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 40px 16px;
+  background:
+    radial-gradient(circle at top left, rgba(100, 240, 199, 0.14), transparent 32%),
+    #08111f;
+}
+
+.resume-upload-panel {
+  width: min(720px, 100%);
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.resume-back-link {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: #64f0c7;
+  font-weight: 800;
+}
+
+.resume-upload-heading h1 {
+  margin-bottom: 12px;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  line-height: 1.1;
+}
+
+.resume-upload-heading p:last-child {
+  color: #b8c4d8;
+}
+
+.resume-upload-form {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.resume-upload-form label {
+  display: grid;
+  gap: 8px;
+  color: #dbe7f7;
+  font-weight: 700;
+}
+
+.resume-upload-form input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  color: #f4f7fb;
+  background: rgba(8, 17, 31, 0.76);
+  font: inherit;
+}
+
+.resume-upload-form .primary-button {
+  width: fit-content;
+}
+
+.resume-upload-status {
+  min-height: 24px;
+  margin: 0;
+  color: #64f0c7;
+  font-weight: 800;
+}
+
+.resume-upload-status.is-error {
+  color: #ff8a8a;
+}

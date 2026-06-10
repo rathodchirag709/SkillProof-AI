@@ -1,0 +1,31 @@
+.eyebrow {
+  margin: 0 0 16px;
+  color: #64f0c7;
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.nav-button,
+.primary-button,
+.secondary-button {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.nav-button,
+.primary-button {
+  color: #07111f;
+  background: #64f0c7;
+}
+
+.secondary-button {
+  color: #f4f7fb;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}

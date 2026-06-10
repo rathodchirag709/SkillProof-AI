@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certificates | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/student-dashboard.css" />
+    <link rel="stylesheet" href="../css/certificates.css" />
+  </head>
+  <body data-required-role="student">
+    <main class="student-dashboard-page">
+      <header class="student-topbar">
+        <a class="dashboard-brand" href="../index.html">SkillProof AI</a>
+        <nav class="dashboard-nav" aria-label="Student dashboard">
+          <a href="student-dashboard.html">Overview</a>
+          <a href="dashboard-skills.html">Skills</a>
+          <a href="dashboard-projects.html">Projects</a>
+          <a href="certificates.html" class="is-active">Certificates</a>
+          <a href="ai-suggestions.html">AI Suggestions</a>
+          <a href="public-profile.html">Public Profile</a>
+          <a href="dashboard-activity.html">Activity</a>
+          <a href="edit-profile.html">Edit Profile</a>
+        </nav>
+        <div class="dashboard-account">
+          <span data-dashboard-user>Loading...</span>
+          <button type="button" data-logout-button>Logout</button>
+        </div>
+      </header>
+
+      <section class="dashboard-content">
+        <header class="dashboard-header">
+          <div>
+            <p class="eyebrow">Certificates</p>
+            <h1>Your certificate proof</h1>
+            <p>Track verified certificates and add proof links for recruiters.</p>
+          </div>
+        </header>
+
+        <div class="dashboard-stats">
+          <article>
+            <span>Total Certificates</span>
+            <strong data-certificate-total>--</strong>
+          </article>
+          <article>
+            <span>Verified</span>
+            <strong data-certificate-verified>--</strong>
+          </article>
+          <article>
+            <span>Pending</span>
+            <strong data-certificate-pending>--</strong>
+          </article>
+          <article>
+            <span>Proof Score</span>
+            <strong data-certificate-score>--</strong>
+          </article>
+        </div>
+
+        <section class="certificate-layout">
+          <article class="dashboard-panel">
+            <div class="panel-heading">
+              <h2>Certificate List</h2>
+            </div>
+
+            <div class="certificate-list" data-certificate-list>
+              <div class="certificate-card">
+                <p>Loading certificates...</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="dashboard-panel">
+            <div class="panel-heading">
+              <h2>Add Certificate</h2>
+            </div>
+
+            <form class="certificate-form" action="certificates.html" data-certificate-form>
+              <label>
+                Certificate title
+                <input type="text" name="title" placeholder="Course certificate" required />
+              </label>
+
+              <label>
+                Issuer
+                <input type="text" name="issuer" placeholder="Issuer name" required />
+              </label>
+
+              <label>
+                Verification link
+                <input type="url" name="verifyLink" placeholder="https://example.com/certificate" />
+              </label>
+
+              <button class="primary-button" type="submit">Add Certificate</button>
+              <p class="certificate-status" data-certificate-status></p>
+            </form>
+          </article>
+        </section>
+
+        <footer class="dashboard-footer">
+          <span>SkillProof AI</span>
+          <span>Certificates Page</span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/certificates.js"></script>
+    <script src="../js/dashboard-auth.js"></script>
+  </body>
+</html>

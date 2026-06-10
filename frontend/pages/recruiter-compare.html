@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compare Candidates | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/recruiter-dashboard.css" />
+  </head>
+  <body data-required-role="recruiter">
+    <main class="recruiter-dashboard-page">
+      <header class="recruiter-topbar">
+        <a class="recruiter-brand" href="../index.html">SkillProof AI</a>
+        <nav class="recruiter-nav" aria-label="Recruiter dashboard">
+          <a href="recruiter-dashboard.html">Search</a>
+          <a href="recruiter-saved.html">Saved</a>
+          <a class="is-active" href="recruiter-compare.html">Compare</a>
+        </nav>
+        <div class="recruiter-account">
+          <span data-recruiter-user>Loading...</span>
+          <button type="button" data-logout-button>Logout</button>
+        </div>
+      </header>
+
+      <section class="recruiter-content">
+        <header class="recruiter-hero">
+          <div>
+            <p class="eyebrow">Compare candidates</p>
+            <h1>Compare profile proof side by side.</h1>
+            <p>Review score, skills, projects, and verification status together.</p>
+          </div>
+        </header>
+
+        <section class="compare-grid" data-list-container data-list-type="compare">
+          <article class="compare-card">
+            <h2>Chirag Sharma</h2>
+            <strong>87</strong>
+            <ul class="recruiter-mini-list">
+              <li>Verified profile</li>
+              <li>5 projects</li>
+              <li>JavaScript, CSS, GitHub</li>
+            </ul>
+            <button type="button" data-remove-item>Remove</button>
+          </article>
+
+          <article class="compare-card">
+            <h2>Aarav Mehta</h2>
+            <strong>82</strong>
+            <ul class="recruiter-mini-list">
+              <li>Verified profile</li>
+              <li>4 projects</li>
+              <li>HTML, JavaScript, GitHub</li>
+            </ul>
+            <button type="button" data-remove-item>Remove</button>
+          </article>
+        </section>
+
+        <p class="recruiter-status" data-list-status></p>
+      </section>
+    </main>
+
+    <script src="../js/recruiter-auth.js"></script>
+    <script src="../js/recruiter-list.js"></script>
+  </body>
+</html>

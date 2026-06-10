@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Suggestions | SkillProof AI</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/student-dashboard.css" />
+    <link rel="stylesheet" href="../css/ai-suggestions.css" />
+  </head>
+  <body data-required-role="student">
+    <main class="student-dashboard-page">
+      <header class="student-topbar">
+        <a class="dashboard-brand" href="../index.html">SkillProof AI</a>
+        <nav class="dashboard-nav" aria-label="Student dashboard">
+          <a href="student-dashboard.html">Overview</a>
+          <a href="dashboard-skills.html">Skills</a>
+          <a href="dashboard-projects.html">Projects</a>
+          <a href="certificates.html">Certificates</a>
+          <a href="ai-suggestions.html" class="is-active">AI Suggestions</a>
+          <a href="public-profile.html">Public Profile</a>
+          <a href="dashboard-activity.html">Activity</a>
+          <a href="edit-profile.html">Edit Profile</a>
+        </nav>
+        <div class="dashboard-account">
+          <span data-dashboard-user>Loading...</span>
+          <button type="button" data-logout-button>Logout</button>
+        </div>
+      </header>
+
+      <section class="dashboard-content">
+        <header class="dashboard-header">
+          <div>
+            <p class="eyebrow">AI Suggestions</p>
+            <h1>Improve your profile with smart guidance</h1>
+            <p>Frontend demo suggestions for resume, skills, projects, and career path.</p>
+          </div>
+          <button class="primary-button" type="button" data-ai-refresh>
+            Refresh Suggestions
+          </button>
+        </header>
+
+        <section class="ai-summary-grid">
+          <article class="ai-summary-card">
+            <span>ATS Score</span>
+            <strong data-ats-score>--</strong>
+            <p data-ats-message>Upload a resume to calculate your ATS score.</p>
+          </article>
+
+          <article class="ai-summary-card">
+            <span>Missing Skills</span>
+            <strong data-missing-count>--</strong>
+            <p data-missing-message>Add skills or projects to detect gaps.</p>
+          </article>
+
+          <article class="ai-summary-card">
+            <span>Career Match</span>
+            <strong data-career-match>Not ready</strong>
+            <p data-career-message>Add profile proof to generate a career match.</p>
+          </article>
+        </section>
+
+        <section class="ai-suggestion-layout">
+          <article class="dashboard-panel">
+            <div class="panel-heading">
+              <h2>Resume Suggestions</h2>
+            </div>
+            <ul class="dashboard-list" data-resume-suggestions>
+              <li>Upload your resume to get suggestions.</li>
+            </ul>
+          </article>
+
+          <article class="dashboard-panel">
+            <div class="panel-heading">
+              <h2>Learning Roadmap</h2>
+            </div>
+            <ol class="ai-roadmap" data-roadmap-list>
+              <li>Add your first skill with a proof link</li>
+              <li>Add one project with GitHub or live demo proof</li>
+              <li>Upload a resume for role-specific AI guidance</li>
+            </ol>
+          </article>
+
+          <article class="dashboard-panel">
+            <div class="panel-heading">
+              <h2>Recommended Projects</h2>
+            </div>
+            <div class="ai-project-list" data-project-list>
+              <span>Add profile data first</span>
+            </div>
+          </article>
+
+          <article class="dashboard-panel">
+            <div class="panel-heading">
+              <h2>Recruiter Summary</h2>
+            </div>
+            <p class="ai-recruiter-summary" data-ai-summary>
+              Add skills, projects, certificates, or a resume to generate a recruiter-ready AI summary.
+            </p>
+          </article>
+        </section>
+
+        <p class="ai-status" data-ai-status></p>
+
+        <footer class="dashboard-footer">
+          <span>SkillProof AI</span>
+          <span>AI Suggestions Page</span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/ai-suggestions.js"></script>
+    <script src="../js/dashboard-auth.js"></script>
+  </body>
+</html>
